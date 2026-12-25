@@ -118,6 +118,6 @@ I build in public, lead developer communities, and ship products for students, b
 
 [Portfolio](https://samkiel.dev) · [SAMKIEL](https://samkiel.tech) · [Blog](https://blog.samkiel.dev) · [hello@samkiel.dev](mailto:hello@samkiel.dev)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF7A2F,55:3D2417,100:0F0D0B&height=110&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0D0B,55:3D2417,100:FF7A2F&height=110&section=footer" alt="" />
 
 </div>
