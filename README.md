@@ -68,10 +68,51 @@ GDG OAU · AWS Student Builder Group OAU · NACOS OAU · D3V++ co-founder · Ife
 
 I build in public, lead developer communities, and ship products for students, businesses and clients.
 
+---
+
+```bash
+➜  samkiell@github  ~  git log --oneline --graph --stats
+```
+
 <div align="center">
 
-<img height="155" src="https://github-readme-stats-salesp07.vercel.app/api?username=samkiell&show_icons=true&theme=github_dark&hide_border=true&bg_color=0F0D0B&title_color=FF7A2F&icon_color=FF7A2F&text_color=F3EEE7&include_all_commits=true&count_private=true" alt="samkiell GitHub stats" />
-<img height="155" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=samkiell&theme=github_dark&hide_border=true&bg_color=0F0D0B&title_color=FF7A2F&text_color=F3EEE7&layout=compact&langs_count=6" alt="samkiell top languages" />
+<img height="160" src="https://github-readme-stats-salesp07.vercel.app/api?username=samkiell&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=7ee787&icon_color=58a6ff&text_color=c9d1d9&include_all_commits=true&count_private=true" />
+<img height="160" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=samkiell&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=7ee787&text_color=c9d1d9&layout=compact&langs_count=8" />
+<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=samkiell&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=30363d&ring=7ee787&fire=ffa657&currStreakLabel=7ee787&sideLabels=8b949e&dates=8b949e" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=samkiell&bg_color=0d1117&color=58a6ff&line=7ee787&point=ffa657&area=true&hide_border=true&area_color=1a3a1a" />
+
+</div>
+
+---
+
+```bash
+➜  samkiell@github  ~  cat ./achievements.log
+```
+
+<div align="center">
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=samkiell&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7)
+
+</div>
+
+---
+
+```bash
+➜  samkiell@github  ~  echo $QUOTE
+```
+
+<div align="center">
+
+![Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+
+</div>
+
+---
+
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=samkiell&label=profile+views&color=7ee787&style=flat)
 
 **Always building. Always shipping.**
 
