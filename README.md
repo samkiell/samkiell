@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0D0B,55:3D2417,100:FF7A2F&height=190&section=header&text=samkiel&fontSize=64&fontColor=F3EEE7&fontAlignY=38&desc=Software%20With%20Intention&descSize=18&descAlignY=62&animation=fadeIn" alt="samkiel wave header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=900&color=FF7A2F&center=true&vCenter=true&width=760&lines=Full-Stack+Engineer;AI+Product+Builder;Founder%2C+SAMKIEL+Technologies;Community+Lead" alt="Full-Stack Engineer, AI Product Builder, Founder of SAMKIEL Technologies, Community Lead" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=900&color=FF7A2F&center=true&vCenter=true&width=760&lines=Software+Engineer;AI+Product+Builder;Founder%2C+SAMKIEL+Technologies;Community+Lead" alt="Software Engineer, AI Product Builder, Founder of SAMKIEL Technologies, Community Lead" />
 
 **samkiel** · Samuel Ezekiel · Software Engineering student at OAU, Ile-Ife · Nigeria
 
