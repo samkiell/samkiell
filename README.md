@@ -13,6 +13,7 @@ Building AI products and client software through SAMKIEL Studio and Agency.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0F0D0B?style=for-the-badge&logo=linkedin&logoColor=F3EEE7)](https://linkedin.com/in/samkiell)
 [![X](https://img.shields.io/badge/@samkieldev-0F0D0B?style=for-the-badge&logo=x&logoColor=F3EEE7)](https://x.com/samkieldev)
 [![Instagram](https://img.shields.io/badge/Instagram-0F0D0B?style=for-the-badge&logo=instagram&logoColor=FF7A2F)](https://instagram.com/samkieldev)
+[![WhatsApp Channel](https://img.shields.io/badge/WhatsApp_Channel-0F0D0B?style=for-the-badge&logo=whatsapp&logoColor=25D366)](https://whatsapp.com/channel/0029VbAhWo3C6Zvf2t4Rne0h)
 [![Email](https://img.shields.io/badge/Email-0F0D0B?style=for-the-badge&logo=gmail&logoColor=FF7A2F)](mailto:hello@samkiel.dev)
 
 </div>
@@ -116,7 +117,7 @@ I build in public, lead developer communities, and ship products for students, b
 
 **Always building. Always shipping.**
 
-[Portfolio](https://samkiel.dev) · [SAMKIEL](https://samkiel.tech) · [Blog](https://blog.samkiel.dev) · [hello@samkiel.dev](mailto:hello@samkiel.dev)
+[Portfolio](https://samkiel.dev) · [SAMKIEL](https://samkiel.tech) · [Blog](https://blog.samkiel.dev) · [WhatsApp Channel](https://whatsapp.com/channel/0029VbAhWo3C6Zvf2t4Rne0h) · [hello@samkiel.dev](mailto:hello@samkiel.dev)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0D0B,55:3D2417,100:FF7A2F&height=110&section=footer" alt="" />
 
